@@ -1,27 +1,53 @@
-# API to SQL ETL Pipeline
+# 🚀 API to SQL ETL Pipeline
 
-## Overview
-This project extracts data from an API, transforms it, and loads it into SQL Server.
+## 📌 Overview
+This project demonstrates a complete ETL (Extract, Transform, Load) pipeline using Python.
 
-## Features
-- API extraction using requests
-- Data validation and transformation
-- Upsert using MERGE (no duplicates)
-- Logging
-- Automation using Task Scheduler
+It extracts data from a REST API, transforms and validates the data, and loads it into SQL Server.
 
-## Tech Stack
+---
+
+## ⚙️ Features
+- Extract data from API using `requests`
+- Transform and clean data
+- Validate records (skip invalid data)
+- Load data into SQL Server using `pyodbc`
+- Incremental loading (avoiding duplicates)
+- Logging for monitoring and debugging
+
+---
+
+## 🛠️ Tech Stack
 - Python
 - SQL Server
-- pyodbc
-- requests
+- REST API
+- PyODBC
+- Requests
 
-## How to Run
-1. Open terminal
-2. Navigate to project folder
-3. Run:
+---
+
+## ▶️ How to Run
+
+1. Install dependencies:
+   pip install -r requirements.txt
+2. Run the pipeline:
    python api_etl.py
 
-## Output
-- Data loaded into users_api table
-- Logs stored in etl_log.txt
+---
+
+## 📊 Output
+- Data is loaded into SQL Server table `users_api`
+- Logs are stored in `etl_log.txt`
+
+---
+
+## 💡 Key Learnings
+- Built end-to-end ETL pipeline
+- Worked with real API data
+- Implemented data validation and error handling
+- Automated data loading process
+
+---
+
+## 🔗 GitHub Repository
+https://github.com/yrohi1928-glitch/api-to-sql-etl-pipeline
